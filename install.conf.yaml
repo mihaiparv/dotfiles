@@ -28,6 +28,9 @@
   # Installs
   - command: ./omarchy/install-packages-set-defaults.sh
     description: Install Omarchy packages and set defaults
+  - command: ./omarchy/install-t2-wifi-firmware.sh
+    description: Install T2 MacBook Wi-Fi and Bluetooth firmware if missing
+    stdin: true
   # Configs
   - command: ./config/configure-apple-keyboard.sh
     description: Configure Macbook Pro Apple Keyboard (see https://wiki.archlinux.org/title/Apple_Keyboard)
