@@ -8,7 +8,8 @@ DOTFILES_ROOT=$(pwd -P)
 . $DOTFILES_ROOT/bin/lib/functions.sh
 
 configure () {
-  mkdir -p ~/.ssh
+  mkdir -p -m 700 ~/.ssh
+  chmod 700 ~/.ssh
   # read_from_lastpass_to_file "iQuest\personal\ssh/config" "--notes" ~/.ssh/config "u=rw,go=r"
   read_from_lastpass_to_file "personal\ssh/mihai.parv@gmail.com" "--field=Private Key" ~/.ssh/mihai.parv@gmail.com "u=rw,go="
   read_from_lastpass_to_file "personal\ssh/mihai.parv@gmail.com" "--field=Public Key" ~/.ssh/mihai.parv@gmail.com.pub "u=rw,go="
