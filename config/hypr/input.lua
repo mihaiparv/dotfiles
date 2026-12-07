@@ -42,6 +42,9 @@ hl.config({
 
       -- Left-click-and-drag with three fingers.
       drag_3fg = 1,
+
+      -- Stop accidental drags while tapping
+      tap_and_drag = false,
     },
   },
 })
